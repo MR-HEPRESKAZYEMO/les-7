@@ -22,15 +22,16 @@ for i in range(200):
     print(next(f))
 '''
 
-'''def Ps4_downloading(number):
+def Ps4_downloading(number):
     i = 0
     while True:
-        yield number ** i
-        i += 1
+        yield number + i
+        i += 2
 
 r = Ps4_downloading(2)
 
 print(next(r))
 print(next(r))
 print(next(r))
-print(next(r))'''
+print(next(r))
+
