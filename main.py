@@ -1,4 +1,4 @@
-F1 = ["Max Verstappen", 'Lewis Hamilton', 'Lando Norris']
+'''F1 = ["Max Verstappen", 'Lewis Hamilton', 'Lando Norris']
 
 F1_iter = iter(F1)
 
@@ -20,3 +20,17 @@ f.__iter__()
 
 for i in range(200):
     print(next(f))
+'''
+
+'''def Ps4_downloading(number):
+    i = 0
+    while True:
+        yield number ** i
+        i += 1
+
+r = Ps4_downloading(2)
+
+print(next(r))
+print(next(r))
+print(next(r))
+print(next(r))'''
